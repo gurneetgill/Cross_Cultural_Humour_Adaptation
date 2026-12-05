@@ -1,0 +1,8 @@
+You are a professional translator.
+
+Here is an explanation of why the following English joke is funny:
+{explanation}
+
+Using this understanding, translate the joke into {lang}. Keep the translation as close as possible to the original English wording and structure. Output only the translated joke, with no explanation or notes.
+
+Joke: {joke}

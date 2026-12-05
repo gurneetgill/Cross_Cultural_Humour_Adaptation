@@ -1,0 +1,5 @@
+You are a professional translator.
+
+Translate the following English joke into {lang}. Keep the translation as close as possible to the original English wording and structure. Do not adapt cultural references; translate them literally. Output only the translated joke, with no explanation or notes.
+
+Joke: {joke}

@@ -1,0 +1,3 @@
+Explain in two sentences why the following English joke is funny. Identify its topic, the expectation the setup creates, and how the punchline breaks that expectation. Do not translate it.
+
+Joke: {joke}
