@@ -1,0 +1,5042 @@
+{
+  "ES_MX_T0001": {
+    "key": "cultural_reference_16__P1__es_mx",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0002": {
+    "key": "exaggeration_18__P3__es_mx",
+    "joke_id": "exaggeration_18",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0003": {
+    "key": "cultural_reference_04__P1__es_mx",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0004": {
+    "key": "exaggeration_09__P2__es_mx",
+    "joke_id": "exaggeration_09",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0005": {
+    "key": "exaggeration_16__P1__es_mx",
+    "joke_id": "exaggeration_16",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0006": {
+    "key": "situational_06__P3__es_mx",
+    "joke_id": "situational_06",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0007": {
+    "key": "situational_10__P3__es_mx",
+    "joke_id": "situational_10",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0008": {
+    "key": "sarcasm_05__P1__es_mx",
+    "joke_id": "sarcasm_05",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0009": {
+    "key": "situational_18__P1__es_mx",
+    "joke_id": "situational_18",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0010": {
+    "key": "cultural_reference_15__P3__es_mx",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0011": {
+    "key": "sarcasm_03__P1__es_mx",
+    "joke_id": "sarcasm_03",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0012": {
+    "key": "situational_05__P2__es_mx",
+    "joke_id": "situational_05",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0013": {
+    "key": "cultural_reference_10__P3__es_mx",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0014": {
+    "key": "exaggeration_07__P1__es_mx",
+    "joke_id": "exaggeration_07",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0015": {
+    "key": "exaggeration_19__P2__es_mx",
+    "joke_id": "exaggeration_19",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0016": {
+    "key": "sarcasm_07__P3__es_mx",
+    "joke_id": "sarcasm_07",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0017": {
+    "key": "cultural_reference_08__P1__es_mx",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0018": {
+    "key": "sarcasm_02__P1__es_mx",
+    "joke_id": "sarcasm_02",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0019": {
+    "key": "situational_04__P2__es_mx",
+    "joke_id": "situational_04",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0020": {
+    "key": "situational_09__P3__es_mx",
+    "joke_id": "situational_09",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0021": {
+    "key": "sarcasm_12__P3__es_mx",
+    "joke_id": "sarcasm_12",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0022": {
+    "key": "sarcasm_19__P3__es_mx",
+    "joke_id": "sarcasm_19",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0023": {
+    "key": "exaggeration_03__P1__es_mx",
+    "joke_id": "exaggeration_03",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0024": {
+    "key": "sarcasm_01__P3__es_mx",
+    "joke_id": "sarcasm_01",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0025": {
+    "key": "sarcasm_10__P3__es_mx",
+    "joke_id": "sarcasm_10",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0026": {
+    "key": "situational_15__P1__es_mx",
+    "joke_id": "situational_15",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0027": {
+    "key": "exaggeration_09__P1__es_mx",
+    "joke_id": "exaggeration_09",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0028": {
+    "key": "situational_17__P1__es_mx",
+    "joke_id": "situational_17",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0029": {
+    "key": "situational_08__P2__es_mx",
+    "joke_id": "situational_08",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0030": {
+    "key": "exaggeration_20__P3__es_mx",
+    "joke_id": "exaggeration_20",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0031": {
+    "key": "sarcasm_15__P1__es_mx",
+    "joke_id": "sarcasm_15",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0032": {
+    "key": "exaggeration_01__P2__es_mx",
+    "joke_id": "exaggeration_01",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0033": {
+    "key": "exaggeration_05__P2__es_mx",
+    "joke_id": "exaggeration_05",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0034": {
+    "key": "situational_18__P3__es_mx",
+    "joke_id": "situational_18",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0035": {
+    "key": "cultural_reference_05__P1__es_mx",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0036": {
+    "key": "situational_20__P3__es_mx",
+    "joke_id": "situational_20",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0037": {
+    "key": "exaggeration_14__P2__es_mx",
+    "joke_id": "exaggeration_14",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0038": {
+    "key": "cultural_reference_10__P1__es_mx",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0039": {
+    "key": "situational_08__P1__es_mx",
+    "joke_id": "situational_08",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0040": {
+    "key": "exaggeration_17__P2__es_mx",
+    "joke_id": "exaggeration_17",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0041": {
+    "key": "sarcasm_07__P1__es_mx",
+    "joke_id": "sarcasm_07",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0042": {
+    "key": "cultural_reference_04__P2__es_mx",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0043": {
+    "key": "situational_13__P3__es_mx",
+    "joke_id": "situational_13",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0044": {
+    "key": "cultural_reference_11__P1__es_mx",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0045": {
+    "key": "cultural_reference_15__P1__es_mx",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0046": {
+    "key": "situational_12__P2__es_mx",
+    "joke_id": "situational_12",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0047": {
+    "key": "exaggeration_15__P2__es_mx",
+    "joke_id": "exaggeration_15",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0048": {
+    "key": "exaggeration_10__P3__es_mx",
+    "joke_id": "exaggeration_10",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0049": {
+    "key": "cultural_reference_02__P2__es_mx",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0050": {
+    "key": "situational_01__P3__es_mx",
+    "joke_id": "situational_01",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0051": {
+    "key": "sarcasm_01__P1__es_mx",
+    "joke_id": "sarcasm_01",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0052": {
+    "key": "cultural_reference_18__P2__es_mx",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0053": {
+    "key": "cultural_reference_02__P3__es_mx",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0054": {
+    "key": "sarcasm_04__P3__es_mx",
+    "joke_id": "sarcasm_04",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0055": {
+    "key": "exaggeration_01__P1__es_mx",
+    "joke_id": "exaggeration_01",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0056": {
+    "key": "cultural_reference_02__P1__es_mx",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0057": {
+    "key": "cultural_reference_06__P1__es_mx",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0058": {
+    "key": "exaggeration_05__P1__es_mx",
+    "joke_id": "exaggeration_05",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0059": {
+    "key": "sarcasm_01__P2__es_mx",
+    "joke_id": "sarcasm_01",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0060": {
+    "key": "sarcasm_13__P2__es_mx",
+    "joke_id": "sarcasm_13",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0061": {
+    "key": "sarcasm_09__P3__es_mx",
+    "joke_id": "sarcasm_09",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0062": {
+    "key": "situational_05__P1__es_mx",
+    "joke_id": "situational_05",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0063": {
+    "key": "exaggeration_14__P1__es_mx",
+    "joke_id": "exaggeration_14",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0064": {
+    "key": "situational_08__P3__es_mx",
+    "joke_id": "situational_08",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0065": {
+    "key": "cultural_reference_01__P3__es_mx",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0066": {
+    "key": "sarcasm_11__P3__es_mx",
+    "joke_id": "sarcasm_11",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0067": {
+    "key": "situational_16__P1__es_mx",
+    "joke_id": "situational_16",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0068": {
+    "key": "exaggeration_08__P1__es_mx",
+    "joke_id": "exaggeration_08",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0069": {
+    "key": "exaggeration_13__P3__es_mx",
+    "joke_id": "exaggeration_13",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0070": {
+    "key": "sarcasm_10__P2__es_mx",
+    "joke_id": "sarcasm_10",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0071": {
+    "key": "sarcasm_09__P2__es_mx",
+    "joke_id": "sarcasm_09",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0072": {
+    "key": "cultural_reference_16__P3__es_mx",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0073": {
+    "key": "exaggeration_18__P2__es_mx",
+    "joke_id": "exaggeration_18",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0074": {
+    "key": "sarcasm_16__P1__es_mx",
+    "joke_id": "sarcasm_16",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0075": {
+    "key": "exaggeration_06__P3__es_mx",
+    "joke_id": "exaggeration_06",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0076": {
+    "key": "cultural_reference_13__P3__es_mx",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0077": {
+    "key": "cultural_reference_05__P2__es_mx",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0078": {
+    "key": "exaggeration_07__P2__es_mx",
+    "joke_id": "exaggeration_07",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0079": {
+    "key": "situational_16__P2__es_mx",
+    "joke_id": "situational_16",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0080": {
+    "key": "exaggeration_02__P2__es_mx",
+    "joke_id": "exaggeration_02",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0081": {
+    "key": "cultural_reference_12__P1__es_mx",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0082": {
+    "key": "cultural_reference_01__P1__es_mx",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0083": {
+    "key": "situational_12__P3__es_mx",
+    "joke_id": "situational_12",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0084": {
+    "key": "situational_07__P3__es_mx",
+    "joke_id": "situational_07",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0085": {
+    "key": "situational_06__P2__es_mx",
+    "joke_id": "situational_06",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0086": {
+    "key": "cultural_reference_13__P2__es_mx",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0087": {
+    "key": "sarcasm_14__P3__es_mx",
+    "joke_id": "sarcasm_14",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0088": {
+    "key": "situational_03__P2__es_mx",
+    "joke_id": "situational_03",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0089": {
+    "key": "exaggeration_08__P2__es_mx",
+    "joke_id": "exaggeration_08",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0090": {
+    "key": "cultural_reference_12__P2__es_mx",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0091": {
+    "key": "situational_11__P1__es_mx",
+    "joke_id": "situational_11",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0092": {
+    "key": "sarcasm_14__P1__es_mx",
+    "joke_id": "sarcasm_14",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0093": {
+    "key": "exaggeration_18__P1__es_mx",
+    "joke_id": "exaggeration_18",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0094": {
+    "key": "sarcasm_19__P2__es_mx",
+    "joke_id": "sarcasm_19",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0095": {
+    "key": "exaggeration_16__P2__es_mx",
+    "joke_id": "exaggeration_16",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0096": {
+    "key": "situational_09__P1__es_mx",
+    "joke_id": "situational_09",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0097": {
+    "key": "situational_19__P2__es_mx",
+    "joke_id": "situational_19",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0098": {
+    "key": "cultural_reference_11__P3__es_mx",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0099": {
+    "key": "sarcasm_05__P3__es_mx",
+    "joke_id": "sarcasm_05",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0100": {
+    "key": "situational_11__P3__es_mx",
+    "joke_id": "situational_11",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0101": {
+    "key": "exaggeration_15__P3__es_mx",
+    "joke_id": "exaggeration_15",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0102": {
+    "key": "cultural_reference_17__P1__es_mx",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0103": {
+    "key": "situational_17__P2__es_mx",
+    "joke_id": "situational_17",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0104": {
+    "key": "sarcasm_19__P1__es_mx",
+    "joke_id": "sarcasm_19",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0105": {
+    "key": "exaggeration_06__P2__es_mx",
+    "joke_id": "exaggeration_06",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0106": {
+    "key": "sarcasm_02__P2__es_mx",
+    "joke_id": "sarcasm_02",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0107": {
+    "key": "situational_07__P2__es_mx",
+    "joke_id": "situational_07",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0108": {
+    "key": "sarcasm_05__P2__es_mx",
+    "joke_id": "sarcasm_05",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0109": {
+    "key": "sarcasm_16__P3__es_mx",
+    "joke_id": "sarcasm_16",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0110": {
+    "key": "sarcasm_12__P1__es_mx",
+    "joke_id": "sarcasm_12",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0111": {
+    "key": "cultural_reference_07__P2__es_mx",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0112": {
+    "key": "sarcasm_09__P1__es_mx",
+    "joke_id": "sarcasm_09",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0113": {
+    "key": "exaggeration_17__P3__es_mx",
+    "joke_id": "exaggeration_17",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0114": {
+    "key": "situational_13__P1__es_mx",
+    "joke_id": "situational_13",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0115": {
+    "key": "situational_01__P2__es_mx",
+    "joke_id": "situational_01",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0116": {
+    "key": "sarcasm_18__P1__es_mx",
+    "joke_id": "sarcasm_18",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0117": {
+    "key": "sarcasm_03__P3__es_mx",
+    "joke_id": "sarcasm_03",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0118": {
+    "key": "exaggeration_02__P3__es_mx",
+    "joke_id": "exaggeration_02",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0119": {
+    "key": "sarcasm_18__P2__es_mx",
+    "joke_id": "sarcasm_18",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0120": {
+    "key": "situational_20__P2__es_mx",
+    "joke_id": "situational_20",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0121": {
+    "key": "cultural_reference_16__P2__es_mx",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0122": {
+    "key": "cultural_reference_18__P1__es_mx",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0123": {
+    "key": "sarcasm_02__P3__es_mx",
+    "joke_id": "sarcasm_02",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0124": {
+    "key": "situational_10__P1__es_mx",
+    "joke_id": "situational_10",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0125": {
+    "key": "sarcasm_06__P1__es_mx",
+    "joke_id": "sarcasm_06",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0126": {
+    "key": "sarcasm_17__P1__es_mx",
+    "joke_id": "sarcasm_17",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0127": {
+    "key": "exaggeration_12__P3__es_mx",
+    "joke_id": "exaggeration_12",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0128": {
+    "key": "sarcasm_04__P2__es_mx",
+    "joke_id": "sarcasm_04",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0129": {
+    "key": "exaggeration_02__P1__es_mx",
+    "joke_id": "exaggeration_02",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0130": {
+    "key": "situational_18__P2__es_mx",
+    "joke_id": "situational_18",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0131": {
+    "key": "situational_03__P1__es_mx",
+    "joke_id": "situational_03",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0132": {
+    "key": "cultural_reference_13__P1__es_mx",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0133": {
+    "key": "situational_02__P2__es_mx",
+    "joke_id": "situational_02",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0134": {
+    "key": "exaggeration_14__P3__es_mx",
+    "joke_id": "exaggeration_14",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0135": {
+    "key": "sarcasm_03__P2__es_mx",
+    "joke_id": "sarcasm_03",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0136": {
+    "key": "situational_12__P1__es_mx",
+    "joke_id": "situational_12",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0137": {
+    "key": "situational_11__P2__es_mx",
+    "joke_id": "situational_11",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0138": {
+    "key": "cultural_reference_19__P1__es_mx",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0139": {
+    "key": "cultural_reference_06__P2__es_mx",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0140": {
+    "key": "sarcasm_13__P1__es_mx",
+    "joke_id": "sarcasm_13",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0141": {
+    "key": "exaggeration_15__P1__es_mx",
+    "joke_id": "exaggeration_15",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0142": {
+    "key": "exaggeration_07__P3__es_mx",
+    "joke_id": "exaggeration_07",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0143": {
+    "key": "situational_15__P2__es_mx",
+    "joke_id": "situational_15",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0144": {
+    "key": "sarcasm_17__P3__es_mx",
+    "joke_id": "sarcasm_17",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0145": {
+    "key": "cultural_reference_05__P3__es_mx",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0146": {
+    "key": "exaggeration_08__P3__es_mx",
+    "joke_id": "exaggeration_08",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0147": {
+    "key": "situational_10__P2__es_mx",
+    "joke_id": "situational_10",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0148": {
+    "key": "sarcasm_08__P2__es_mx",
+    "joke_id": "sarcasm_08",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0149": {
+    "key": "exaggeration_04__P1__es_mx",
+    "joke_id": "exaggeration_04",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0150": {
+    "key": "sarcasm_15__P3__es_mx",
+    "joke_id": "sarcasm_15",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0151": {
+    "key": "exaggeration_20__P2__es_mx",
+    "joke_id": "exaggeration_20",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0152": {
+    "key": "sarcasm_20__P1__es_mx",
+    "joke_id": "sarcasm_20",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0153": {
+    "key": "situational_19__P1__es_mx",
+    "joke_id": "situational_19",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0154": {
+    "key": "sarcasm_06__P2__es_mx",
+    "joke_id": "sarcasm_06",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0155": {
+    "key": "cultural_reference_15__P2__es_mx",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0156": {
+    "key": "cultural_reference_07__P1__es_mx",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0157": {
+    "key": "exaggeration_03__P3__es_mx",
+    "joke_id": "exaggeration_03",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0158": {
+    "key": "cultural_reference_18__P3__es_mx",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0159": {
+    "key": "exaggeration_11__P1__es_mx",
+    "joke_id": "exaggeration_11",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0160": {
+    "key": "exaggeration_12__P2__es_mx",
+    "joke_id": "exaggeration_12",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0161": {
+    "key": "cultural_reference_14__P3__es_mx",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0162": {
+    "key": "exaggeration_12__P1__es_mx",
+    "joke_id": "exaggeration_12",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0163": {
+    "key": "exaggeration_19__P3__es_mx",
+    "joke_id": "exaggeration_19",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0164": {
+    "key": "situational_07__P1__es_mx",
+    "joke_id": "situational_07",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0165": {
+    "key": "situational_04__P3__es_mx",
+    "joke_id": "situational_04",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0166": {
+    "key": "cultural_reference_09__P2__es_mx",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0167": {
+    "key": "situational_14__P1__es_mx",
+    "joke_id": "situational_14",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0168": {
+    "key": "situational_01__P1__es_mx",
+    "joke_id": "situational_01",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0169": {
+    "key": "exaggeration_05__P3__es_mx",
+    "joke_id": "exaggeration_05",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0170": {
+    "key": "cultural_reference_20__P2__es_mx",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0171": {
+    "key": "sarcasm_17__P2__es_mx",
+    "joke_id": "sarcasm_17",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0172": {
+    "key": "situational_02__P3__es_mx",
+    "joke_id": "situational_02",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0173": {
+    "key": "cultural_reference_06__P3__es_mx",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0174": {
+    "key": "cultural_reference_17__P2__es_mx",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0175": {
+    "key": "sarcasm_10__P1__es_mx",
+    "joke_id": "sarcasm_10",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0176": {
+    "key": "exaggeration_11__P3__es_mx",
+    "joke_id": "exaggeration_11",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0177": {
+    "key": "sarcasm_13__P3__es_mx",
+    "joke_id": "sarcasm_13",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0178": {
+    "key": "sarcasm_14__P2__es_mx",
+    "joke_id": "sarcasm_14",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0179": {
+    "key": "exaggeration_06__P1__es_mx",
+    "joke_id": "exaggeration_06",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0180": {
+    "key": "sarcasm_08__P1__es_mx",
+    "joke_id": "sarcasm_08",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0181": {
+    "key": "cultural_reference_07__P3__es_mx",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0182": {
+    "key": "exaggeration_13__P1__es_mx",
+    "joke_id": "exaggeration_13",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0183": {
+    "key": "cultural_reference_11__P2__es_mx",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0184": {
+    "key": "sarcasm_06__P3__es_mx",
+    "joke_id": "sarcasm_06",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0185": {
+    "key": "exaggeration_20__P1__es_mx",
+    "joke_id": "exaggeration_20",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0186": {
+    "key": "cultural_reference_04__P3__es_mx",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0187": {
+    "key": "exaggeration_03__P2__es_mx",
+    "joke_id": "exaggeration_03",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0188": {
+    "key": "situational_13__P2__es_mx",
+    "joke_id": "situational_13",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0189": {
+    "key": "exaggeration_10__P2__es_mx",
+    "joke_id": "exaggeration_10",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0190": {
+    "key": "exaggeration_11__P2__es_mx",
+    "joke_id": "exaggeration_11",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0191": {
+    "key": "cultural_reference_09__P1__es_mx",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0192": {
+    "key": "exaggeration_13__P2__es_mx",
+    "joke_id": "exaggeration_13",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0193": {
+    "key": "situational_14__P3__es_mx",
+    "joke_id": "situational_14",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0194": {
+    "key": "situational_17__P3__es_mx",
+    "joke_id": "situational_17",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0195": {
+    "key": "exaggeration_09__P3__es_mx",
+    "joke_id": "exaggeration_09",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0196": {
+    "key": "situational_06__P1__es_mx",
+    "joke_id": "situational_06",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0197": {
+    "key": "situational_14__P2__es_mx",
+    "joke_id": "situational_14",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0198": {
+    "key": "cultural_reference_14__P1__es_mx",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0199": {
+    "key": "situational_09__P2__es_mx",
+    "joke_id": "situational_09",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0200": {
+    "key": "exaggeration_10__P1__es_mx",
+    "joke_id": "exaggeration_10",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0201": {
+    "key": "situational_15__P3__es_mx",
+    "joke_id": "situational_15",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0202": {
+    "key": "sarcasm_20__P2__es_mx",
+    "joke_id": "sarcasm_20",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0203": {
+    "key": "cultural_reference_14__P2__es_mx",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0204": {
+    "key": "situational_05__P3__es_mx",
+    "joke_id": "situational_05",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0205": {
+    "key": "cultural_reference_01__P2__es_mx",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0206": {
+    "key": "exaggeration_04__P3__es_mx",
+    "joke_id": "exaggeration_04",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0207": {
+    "key": "sarcasm_11__P1__es_mx",
+    "joke_id": "sarcasm_11",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0208": {
+    "key": "exaggeration_19__P1__es_mx",
+    "joke_id": "exaggeration_19",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0209": {
+    "key": "cultural_reference_19__P3__es_mx",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0210": {
+    "key": "exaggeration_16__P3__es_mx",
+    "joke_id": "exaggeration_16",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0211": {
+    "key": "situational_16__P3__es_mx",
+    "joke_id": "situational_16",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0212": {
+    "key": "sarcasm_20__P3__es_mx",
+    "joke_id": "sarcasm_20",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0213": {
+    "key": "sarcasm_16__P2__es_mx",
+    "joke_id": "sarcasm_16",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0214": {
+    "key": "situational_02__P1__es_mx",
+    "joke_id": "situational_02",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0215": {
+    "key": "cultural_reference_17__P3__es_mx",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0216": {
+    "key": "sarcasm_08__P3__es_mx",
+    "joke_id": "sarcasm_08",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0217": {
+    "key": "situational_20__P1__es_mx",
+    "joke_id": "situational_20",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0218": {
+    "key": "sarcasm_12__P2__es_mx",
+    "joke_id": "sarcasm_12",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0219": {
+    "key": "sarcasm_04__P1__es_mx",
+    "joke_id": "sarcasm_04",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0220": {
+    "key": "cultural_reference_20__P3__es_mx",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0221": {
+    "key": "cultural_reference_19__P2__es_mx",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0222": {
+    "key": "cultural_reference_08__P3__es_mx",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0223": {
+    "key": "cultural_reference_03__P2__es_mx",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0224": {
+    "key": "exaggeration_17__P1__es_mx",
+    "joke_id": "exaggeration_17",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0225": {
+    "key": "cultural_reference_03__P3__es_mx",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0226": {
+    "key": "sarcasm_11__P2__es_mx",
+    "joke_id": "sarcasm_11",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0227": {
+    "key": "cultural_reference_08__P2__es_mx",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0228": {
+    "key": "sarcasm_07__P2__es_mx",
+    "joke_id": "sarcasm_07",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0229": {
+    "key": "situational_19__P3__es_mx",
+    "joke_id": "situational_19",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0230": {
+    "key": "sarcasm_18__P3__es_mx",
+    "joke_id": "sarcasm_18",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ES_MX_T0231": {
+    "key": "cultural_reference_09__P3__es_mx",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0232": {
+    "key": "situational_03__P3__es_mx",
+    "joke_id": "situational_03",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0233": {
+    "key": "cultural_reference_12__P3__es_mx",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0234": {
+    "key": "cultural_reference_20__P1__es_mx",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0235": {
+    "key": "exaggeration_01__P3__es_mx",
+    "joke_id": "exaggeration_01",
+    "prompt": "P3",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0236": {
+    "key": "exaggeration_04__P2__es_mx",
+    "joke_id": "exaggeration_04",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "exaggeration"
+  },
+  "ES_MX_T0237": {
+    "key": "situational_04__P1__es_mx",
+    "joke_id": "situational_04",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "situational"
+  },
+  "ES_MX_T0238": {
+    "key": "cultural_reference_03__P1__es_mx",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P1",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0239": {
+    "key": "cultural_reference_10__P2__es_mx",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "cultural_reference"
+  },
+  "ES_MX_T0240": {
+    "key": "sarcasm_15__P2__es_mx",
+    "joke_id": "sarcasm_15",
+    "prompt": "P2",
+    "lang": "es_mx",
+    "category": "sarcasm"
+  },
+  "ZH_T0001": {
+    "key": "cultural_reference_10__P2__zh",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0002": {
+    "key": "sarcasm_13__P1__zh",
+    "joke_id": "sarcasm_13",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0003": {
+    "key": "cultural_reference_14__P3__zh",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0004": {
+    "key": "cultural_reference_16__P1__zh",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0005": {
+    "key": "situational_16__P3__zh",
+    "joke_id": "situational_16",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0006": {
+    "key": "exaggeration_12__P2__zh",
+    "joke_id": "exaggeration_12",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0007": {
+    "key": "situational_06__P2__zh",
+    "joke_id": "situational_06",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0008": {
+    "key": "sarcasm_17__P3__zh",
+    "joke_id": "sarcasm_17",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0009": {
+    "key": "situational_05__P1__zh",
+    "joke_id": "situational_05",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0010": {
+    "key": "sarcasm_04__P1__zh",
+    "joke_id": "sarcasm_04",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0011": {
+    "key": "cultural_reference_02__P2__zh",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0012": {
+    "key": "situational_18__P2__zh",
+    "joke_id": "situational_18",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0013": {
+    "key": "situational_15__P1__zh",
+    "joke_id": "situational_15",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0014": {
+    "key": "sarcasm_08__P1__zh",
+    "joke_id": "sarcasm_08",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0015": {
+    "key": "exaggeration_18__P1__zh",
+    "joke_id": "exaggeration_18",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0016": {
+    "key": "sarcasm_12__P2__zh",
+    "joke_id": "sarcasm_12",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0017": {
+    "key": "exaggeration_10__P1__zh",
+    "joke_id": "exaggeration_10",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0018": {
+    "key": "situational_20__P1__zh",
+    "joke_id": "situational_20",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0019": {
+    "key": "situational_02__P2__zh",
+    "joke_id": "situational_02",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0020": {
+    "key": "situational_04__P2__zh",
+    "joke_id": "situational_04",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0021": {
+    "key": "sarcasm_19__P1__zh",
+    "joke_id": "sarcasm_19",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0022": {
+    "key": "situational_10__P1__zh",
+    "joke_id": "situational_10",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0023": {
+    "key": "cultural_reference_03__P2__zh",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0024": {
+    "key": "sarcasm_09__P2__zh",
+    "joke_id": "sarcasm_09",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0025": {
+    "key": "cultural_reference_08__P1__zh",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0026": {
+    "key": "cultural_reference_17__P3__zh",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0027": {
+    "key": "exaggeration_13__P1__zh",
+    "joke_id": "exaggeration_13",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0028": {
+    "key": "situational_05__P3__zh",
+    "joke_id": "situational_05",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0029": {
+    "key": "sarcasm_18__P1__zh",
+    "joke_id": "sarcasm_18",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0030": {
+    "key": "cultural_reference_10__P3__zh",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0031": {
+    "key": "situational_08__P1__zh",
+    "joke_id": "situational_08",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0032": {
+    "key": "cultural_reference_20__P3__zh",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0033": {
+    "key": "exaggeration_02__P3__zh",
+    "joke_id": "exaggeration_02",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0034": {
+    "key": "sarcasm_20__P3__zh",
+    "joke_id": "sarcasm_20",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0035": {
+    "key": "sarcasm_04__P3__zh",
+    "joke_id": "sarcasm_04",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0036": {
+    "key": "sarcasm_08__P3__zh",
+    "joke_id": "sarcasm_08",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0037": {
+    "key": "situational_18__P3__zh",
+    "joke_id": "situational_18",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0038": {
+    "key": "cultural_reference_18__P1__zh",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0039": {
+    "key": "situational_01__P3__zh",
+    "joke_id": "situational_01",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0040": {
+    "key": "situational_09__P2__zh",
+    "joke_id": "situational_09",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0041": {
+    "key": "sarcasm_02__P3__zh",
+    "joke_id": "sarcasm_02",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0042": {
+    "key": "situational_11__P2__zh",
+    "joke_id": "situational_11",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0043": {
+    "key": "sarcasm_15__P1__zh",
+    "joke_id": "sarcasm_15",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0044": {
+    "key": "exaggeration_11__P2__zh",
+    "joke_id": "exaggeration_11",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0045": {
+    "key": "cultural_reference_08__P2__zh",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0046": {
+    "key": "situational_16__P2__zh",
+    "joke_id": "situational_16",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0047": {
+    "key": "sarcasm_15__P2__zh",
+    "joke_id": "sarcasm_15",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0048": {
+    "key": "exaggeration_10__P3__zh",
+    "joke_id": "exaggeration_10",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0049": {
+    "key": "sarcasm_12__P3__zh",
+    "joke_id": "sarcasm_12",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0050": {
+    "key": "situational_11__P1__zh",
+    "joke_id": "situational_11",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0051": {
+    "key": "sarcasm_01__P1__zh",
+    "joke_id": "sarcasm_01",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0052": {
+    "key": "sarcasm_03__P1__zh",
+    "joke_id": "sarcasm_03",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0053": {
+    "key": "exaggeration_05__P3__zh",
+    "joke_id": "exaggeration_05",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0054": {
+    "key": "cultural_reference_13__P2__zh",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0055": {
+    "key": "situational_04__P1__zh",
+    "joke_id": "situational_04",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0056": {
+    "key": "cultural_reference_18__P3__zh",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0057": {
+    "key": "sarcasm_03__P2__zh",
+    "joke_id": "sarcasm_03",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0058": {
+    "key": "exaggeration_10__P2__zh",
+    "joke_id": "exaggeration_10",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0059": {
+    "key": "sarcasm_09__P1__zh",
+    "joke_id": "sarcasm_09",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0060": {
+    "key": "cultural_reference_20__P1__zh",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0061": {
+    "key": "sarcasm_19__P2__zh",
+    "joke_id": "sarcasm_19",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0062": {
+    "key": "situational_06__P1__zh",
+    "joke_id": "situational_06",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0063": {
+    "key": "situational_19__P3__zh",
+    "joke_id": "situational_19",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0064": {
+    "key": "sarcasm_13__P2__zh",
+    "joke_id": "sarcasm_13",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0065": {
+    "key": "exaggeration_11__P3__zh",
+    "joke_id": "exaggeration_11",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0066": {
+    "key": "exaggeration_14__P2__zh",
+    "joke_id": "exaggeration_14",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0067": {
+    "key": "situational_13__P2__zh",
+    "joke_id": "situational_13",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0068": {
+    "key": "sarcasm_18__P3__zh",
+    "joke_id": "sarcasm_18",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0069": {
+    "key": "exaggeration_17__P2__zh",
+    "joke_id": "exaggeration_17",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0070": {
+    "key": "exaggeration_08__P2__zh",
+    "joke_id": "exaggeration_08",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0071": {
+    "key": "sarcasm_11__P3__zh",
+    "joke_id": "sarcasm_11",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0072": {
+    "key": "situational_01__P1__zh",
+    "joke_id": "situational_01",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0073": {
+    "key": "sarcasm_20__P2__zh",
+    "joke_id": "sarcasm_20",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0074": {
+    "key": "cultural_reference_02__P3__zh",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0075": {
+    "key": "situational_08__P3__zh",
+    "joke_id": "situational_08",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0076": {
+    "key": "situational_02__P1__zh",
+    "joke_id": "situational_02",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0077": {
+    "key": "cultural_reference_04__P3__zh",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0078": {
+    "key": "cultural_reference_03__P1__zh",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0079": {
+    "key": "cultural_reference_11__P3__zh",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0080": {
+    "key": "situational_19__P1__zh",
+    "joke_id": "situational_19",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0081": {
+    "key": "situational_14__P3__zh",
+    "joke_id": "situational_14",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0082": {
+    "key": "exaggeration_12__P1__zh",
+    "joke_id": "exaggeration_12",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0083": {
+    "key": "exaggeration_08__P1__zh",
+    "joke_id": "exaggeration_08",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0084": {
+    "key": "sarcasm_20__P1__zh",
+    "joke_id": "sarcasm_20",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0085": {
+    "key": "cultural_reference_15__P2__zh",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0086": {
+    "key": "cultural_reference_09__P3__zh",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0087": {
+    "key": "exaggeration_06__P3__zh",
+    "joke_id": "exaggeration_06",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0088": {
+    "key": "situational_20__P2__zh",
+    "joke_id": "situational_20",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0089": {
+    "key": "cultural_reference_12__P2__zh",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0090": {
+    "key": "situational_06__P3__zh",
+    "joke_id": "situational_06",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0091": {
+    "key": "exaggeration_13__P3__zh",
+    "joke_id": "exaggeration_13",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0092": {
+    "key": "exaggeration_12__P3__zh",
+    "joke_id": "exaggeration_12",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0093": {
+    "key": "sarcasm_12__P1__zh",
+    "joke_id": "sarcasm_12",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0094": {
+    "key": "situational_07__P2__zh",
+    "joke_id": "situational_07",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0095": {
+    "key": "sarcasm_15__P3__zh",
+    "joke_id": "sarcasm_15",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0096": {
+    "key": "situational_14__P1__zh",
+    "joke_id": "situational_14",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0097": {
+    "key": "exaggeration_09__P1__zh",
+    "joke_id": "exaggeration_09",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0098": {
+    "key": "situational_11__P3__zh",
+    "joke_id": "situational_11",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0099": {
+    "key": "exaggeration_04__P2__zh",
+    "joke_id": "exaggeration_04",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0100": {
+    "key": "exaggeration_09__P2__zh",
+    "joke_id": "exaggeration_09",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0101": {
+    "key": "cultural_reference_01__P2__zh",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0102": {
+    "key": "sarcasm_05__P3__zh",
+    "joke_id": "sarcasm_05",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0103": {
+    "key": "exaggeration_08__P3__zh",
+    "joke_id": "exaggeration_08",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0104": {
+    "key": "exaggeration_07__P1__zh",
+    "joke_id": "exaggeration_07",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0105": {
+    "key": "cultural_reference_13__P3__zh",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0106": {
+    "key": "situational_15__P3__zh",
+    "joke_id": "situational_15",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0107": {
+    "key": "exaggeration_04__P1__zh",
+    "joke_id": "exaggeration_04",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0108": {
+    "key": "exaggeration_16__P2__zh",
+    "joke_id": "exaggeration_16",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0109": {
+    "key": "cultural_reference_19__P3__zh",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0110": {
+    "key": "situational_13__P3__zh",
+    "joke_id": "situational_13",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0111": {
+    "key": "cultural_reference_13__P1__zh",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0112": {
+    "key": "sarcasm_11__P1__zh",
+    "joke_id": "sarcasm_11",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0113": {
+    "key": "cultural_reference_11__P2__zh",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0114": {
+    "key": "exaggeration_19__P2__zh",
+    "joke_id": "exaggeration_19",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0115": {
+    "key": "cultural_reference_03__P3__zh",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0116": {
+    "key": "exaggeration_18__P2__zh",
+    "joke_id": "exaggeration_18",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0117": {
+    "key": "cultural_reference_15__P3__zh",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0118": {
+    "key": "cultural_reference_06__P2__zh",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0119": {
+    "key": "sarcasm_05__P1__zh",
+    "joke_id": "sarcasm_05",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0120": {
+    "key": "exaggeration_02__P2__zh",
+    "joke_id": "exaggeration_02",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0121": {
+    "key": "situational_10__P3__zh",
+    "joke_id": "situational_10",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0122": {
+    "key": "exaggeration_03__P3__zh",
+    "joke_id": "exaggeration_03",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0123": {
+    "key": "cultural_reference_04__P1__zh",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0124": {
+    "key": "sarcasm_14__P1__zh",
+    "joke_id": "sarcasm_14",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0125": {
+    "key": "exaggeration_05__P1__zh",
+    "joke_id": "exaggeration_05",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0126": {
+    "key": "exaggeration_07__P2__zh",
+    "joke_id": "exaggeration_07",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0127": {
+    "key": "cultural_reference_20__P2__zh",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0128": {
+    "key": "cultural_reference_01__P3__zh",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0129": {
+    "key": "cultural_reference_07__P1__zh",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0130": {
+    "key": "sarcasm_06__P2__zh",
+    "joke_id": "sarcasm_06",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0131": {
+    "key": "exaggeration_20__P1__zh",
+    "joke_id": "exaggeration_20",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0132": {
+    "key": "exaggeration_06__P2__zh",
+    "joke_id": "exaggeration_06",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0133": {
+    "key": "cultural_reference_12__P1__zh",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0134": {
+    "key": "exaggeration_14__P3__zh",
+    "joke_id": "exaggeration_14",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0135": {
+    "key": "sarcasm_19__P3__zh",
+    "joke_id": "sarcasm_19",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0136": {
+    "key": "exaggeration_01__P2__zh",
+    "joke_id": "exaggeration_01",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0137": {
+    "key": "sarcasm_07__P2__zh",
+    "joke_id": "sarcasm_07",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0138": {
+    "key": "cultural_reference_18__P2__zh",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0139": {
+    "key": "exaggeration_03__P1__zh",
+    "joke_id": "exaggeration_03",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0140": {
+    "key": "sarcasm_14__P3__zh",
+    "joke_id": "sarcasm_14",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0141": {
+    "key": "sarcasm_05__P2__zh",
+    "joke_id": "sarcasm_05",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0142": {
+    "key": "exaggeration_16__P3__zh",
+    "joke_id": "exaggeration_16",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0143": {
+    "key": "sarcasm_11__P2__zh",
+    "joke_id": "sarcasm_11",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0144": {
+    "key": "cultural_reference_04__P2__zh",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0145": {
+    "key": "situational_07__P1__zh",
+    "joke_id": "situational_07",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0146": {
+    "key": "cultural_reference_11__P1__zh",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0147": {
+    "key": "situational_12__P1__zh",
+    "joke_id": "situational_12",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0148": {
+    "key": "situational_03__P3__zh",
+    "joke_id": "situational_03",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0149": {
+    "key": "sarcasm_13__P3__zh",
+    "joke_id": "sarcasm_13",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0150": {
+    "key": "cultural_reference_06__P3__zh",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0151": {
+    "key": "cultural_reference_16__P3__zh",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0152": {
+    "key": "cultural_reference_07__P3__zh",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0153": {
+    "key": "sarcasm_04__P2__zh",
+    "joke_id": "sarcasm_04",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0154": {
+    "key": "sarcasm_14__P2__zh",
+    "joke_id": "sarcasm_14",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0155": {
+    "key": "cultural_reference_14__P2__zh",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0156": {
+    "key": "sarcasm_06__P1__zh",
+    "joke_id": "sarcasm_06",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0157": {
+    "key": "sarcasm_03__P3__zh",
+    "joke_id": "sarcasm_03",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0158": {
+    "key": "sarcasm_01__P3__zh",
+    "joke_id": "sarcasm_01",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0159": {
+    "key": "sarcasm_10__P3__zh",
+    "joke_id": "sarcasm_10",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0160": {
+    "key": "situational_05__P2__zh",
+    "joke_id": "situational_05",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0161": {
+    "key": "situational_13__P1__zh",
+    "joke_id": "situational_13",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0162": {
+    "key": "exaggeration_07__P3__zh",
+    "joke_id": "exaggeration_07",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0163": {
+    "key": "situational_01__P2__zh",
+    "joke_id": "situational_01",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0164": {
+    "key": "situational_04__P3__zh",
+    "joke_id": "situational_04",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0165": {
+    "key": "sarcasm_10__P2__zh",
+    "joke_id": "sarcasm_10",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0166": {
+    "key": "cultural_reference_05__P3__zh",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0167": {
+    "key": "cultural_reference_19__P2__zh",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0168": {
+    "key": "exaggeration_06__P1__zh",
+    "joke_id": "exaggeration_06",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0169": {
+    "key": "situational_18__P1__zh",
+    "joke_id": "situational_18",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0170": {
+    "key": "cultural_reference_14__P1__zh",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0171": {
+    "key": "situational_20__P3__zh",
+    "joke_id": "situational_20",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0172": {
+    "key": "sarcasm_17__P2__zh",
+    "joke_id": "sarcasm_17",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0173": {
+    "key": "sarcasm_08__P2__zh",
+    "joke_id": "sarcasm_08",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0174": {
+    "key": "situational_08__P2__zh",
+    "joke_id": "situational_08",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0175": {
+    "key": "exaggeration_05__P2__zh",
+    "joke_id": "exaggeration_05",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0176": {
+    "key": "exaggeration_19__P3__zh",
+    "joke_id": "exaggeration_19",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0177": {
+    "key": "exaggeration_03__P2__zh",
+    "joke_id": "exaggeration_03",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0178": {
+    "key": "exaggeration_14__P1__zh",
+    "joke_id": "exaggeration_14",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0179": {
+    "key": "cultural_reference_01__P1__zh",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0180": {
+    "key": "exaggeration_13__P2__zh",
+    "joke_id": "exaggeration_13",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0181": {
+    "key": "situational_03__P2__zh",
+    "joke_id": "situational_03",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0182": {
+    "key": "situational_12__P2__zh",
+    "joke_id": "situational_12",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0183": {
+    "key": "exaggeration_15__P1__zh",
+    "joke_id": "exaggeration_15",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0184": {
+    "key": "cultural_reference_19__P1__zh",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0185": {
+    "key": "sarcasm_02__P1__zh",
+    "joke_id": "sarcasm_02",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0186": {
+    "key": "situational_17__P3__zh",
+    "joke_id": "situational_17",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0187": {
+    "key": "sarcasm_02__P2__zh",
+    "joke_id": "sarcasm_02",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0188": {
+    "key": "cultural_reference_15__P1__zh",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0189": {
+    "key": "exaggeration_01__P1__zh",
+    "joke_id": "exaggeration_01",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0190": {
+    "key": "cultural_reference_08__P3__zh",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0191": {
+    "key": "cultural_reference_02__P1__zh",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0192": {
+    "key": "sarcasm_07__P1__zh",
+    "joke_id": "sarcasm_07",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0193": {
+    "key": "sarcasm_16__P2__zh",
+    "joke_id": "sarcasm_16",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0194": {
+    "key": "cultural_reference_05__P1__zh",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0195": {
+    "key": "situational_12__P3__zh",
+    "joke_id": "situational_12",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0196": {
+    "key": "sarcasm_07__P3__zh",
+    "joke_id": "sarcasm_07",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0197": {
+    "key": "exaggeration_18__P3__zh",
+    "joke_id": "exaggeration_18",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0198": {
+    "key": "cultural_reference_07__P2__zh",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0199": {
+    "key": "situational_10__P2__zh",
+    "joke_id": "situational_10",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0200": {
+    "key": "exaggeration_20__P2__zh",
+    "joke_id": "exaggeration_20",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0201": {
+    "key": "exaggeration_04__P3__zh",
+    "joke_id": "exaggeration_04",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0202": {
+    "key": "cultural_reference_16__P2__zh",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0203": {
+    "key": "situational_15__P2__zh",
+    "joke_id": "situational_15",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0204": {
+    "key": "cultural_reference_12__P3__zh",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0205": {
+    "key": "exaggeration_19__P1__zh",
+    "joke_id": "exaggeration_19",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0206": {
+    "key": "sarcasm_06__P3__zh",
+    "joke_id": "sarcasm_06",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0207": {
+    "key": "situational_17__P2__zh",
+    "joke_id": "situational_17",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0208": {
+    "key": "cultural_reference_17__P2__zh",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0209": {
+    "key": "exaggeration_02__P1__zh",
+    "joke_id": "exaggeration_02",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0210": {
+    "key": "cultural_reference_10__P1__zh",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0211": {
+    "key": "situational_09__P1__zh",
+    "joke_id": "situational_09",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0212": {
+    "key": "exaggeration_09__P3__zh",
+    "joke_id": "exaggeration_09",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0213": {
+    "key": "situational_14__P2__zh",
+    "joke_id": "situational_14",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0214": {
+    "key": "exaggeration_15__P2__zh",
+    "joke_id": "exaggeration_15",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0215": {
+    "key": "cultural_reference_06__P1__zh",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0216": {
+    "key": "cultural_reference_09__P2__zh",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0217": {
+    "key": "sarcasm_16__P1__zh",
+    "joke_id": "sarcasm_16",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0218": {
+    "key": "sarcasm_18__P2__zh",
+    "joke_id": "sarcasm_18",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0219": {
+    "key": "sarcasm_16__P3__zh",
+    "joke_id": "sarcasm_16",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0220": {
+    "key": "cultural_reference_05__P2__zh",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0221": {
+    "key": "situational_03__P1__zh",
+    "joke_id": "situational_03",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0222": {
+    "key": "exaggeration_20__P3__zh",
+    "joke_id": "exaggeration_20",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0223": {
+    "key": "exaggeration_16__P1__zh",
+    "joke_id": "exaggeration_16",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0224": {
+    "key": "exaggeration_17__P1__zh",
+    "joke_id": "exaggeration_17",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0225": {
+    "key": "exaggeration_11__P1__zh",
+    "joke_id": "exaggeration_11",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0226": {
+    "key": "exaggeration_17__P3__zh",
+    "joke_id": "exaggeration_17",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0227": {
+    "key": "sarcasm_17__P1__zh",
+    "joke_id": "sarcasm_17",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0228": {
+    "key": "situational_17__P1__zh",
+    "joke_id": "situational_17",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0229": {
+    "key": "cultural_reference_09__P1__zh",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0230": {
+    "key": "cultural_reference_17__P1__zh",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "cultural_reference"
+  },
+  "ZH_T0231": {
+    "key": "exaggeration_15__P3__zh",
+    "joke_id": "exaggeration_15",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0232": {
+    "key": "situational_09__P3__zh",
+    "joke_id": "situational_09",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0233": {
+    "key": "situational_19__P2__zh",
+    "joke_id": "situational_19",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0234": {
+    "key": "situational_07__P3__zh",
+    "joke_id": "situational_07",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0235": {
+    "key": "exaggeration_01__P3__zh",
+    "joke_id": "exaggeration_01",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "exaggeration"
+  },
+  "ZH_T0236": {
+    "key": "sarcasm_01__P2__zh",
+    "joke_id": "sarcasm_01",
+    "prompt": "P2",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0237": {
+    "key": "sarcasm_10__P1__zh",
+    "joke_id": "sarcasm_10",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0238": {
+    "key": "sarcasm_09__P3__zh",
+    "joke_id": "sarcasm_09",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "sarcasm"
+  },
+  "ZH_T0239": {
+    "key": "situational_16__P1__zh",
+    "joke_id": "situational_16",
+    "prompt": "P1",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "ZH_T0240": {
+    "key": "situational_02__P3__zh",
+    "joke_id": "situational_02",
+    "prompt": "P3",
+    "lang": "zh",
+    "category": "situational"
+  },
+  "PA_T0001": {
+    "key": "cultural_reference_03__P3__pa",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0002": {
+    "key": "situational_07__P1__pa",
+    "joke_id": "situational_07",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0003": {
+    "key": "exaggeration_11__P2__pa",
+    "joke_id": "exaggeration_11",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0004": {
+    "key": "cultural_reference_06__P2__pa",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0005": {
+    "key": "cultural_reference_14__P1__pa",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0006": {
+    "key": "sarcasm_01__P1__pa",
+    "joke_id": "sarcasm_01",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0007": {
+    "key": "cultural_reference_19__P2__pa",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0008": {
+    "key": "sarcasm_02__P3__pa",
+    "joke_id": "sarcasm_02",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0009": {
+    "key": "situational_08__P2__pa",
+    "joke_id": "situational_08",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0010": {
+    "key": "sarcasm_07__P1__pa",
+    "joke_id": "sarcasm_07",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0011": {
+    "key": "situational_17__P2__pa",
+    "joke_id": "situational_17",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0012": {
+    "key": "cultural_reference_01__P3__pa",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0013": {
+    "key": "exaggeration_17__P2__pa",
+    "joke_id": "exaggeration_17",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0014": {
+    "key": "exaggeration_19__P2__pa",
+    "joke_id": "exaggeration_19",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0015": {
+    "key": "cultural_reference_16__P3__pa",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0016": {
+    "key": "sarcasm_06__P1__pa",
+    "joke_id": "sarcasm_06",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0017": {
+    "key": "exaggeration_20__P1__pa",
+    "joke_id": "exaggeration_20",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0018": {
+    "key": "situational_10__P2__pa",
+    "joke_id": "situational_10",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0019": {
+    "key": "exaggeration_14__P3__pa",
+    "joke_id": "exaggeration_14",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0020": {
+    "key": "cultural_reference_14__P3__pa",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0021": {
+    "key": "situational_20__P3__pa",
+    "joke_id": "situational_20",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0022": {
+    "key": "sarcasm_19__P3__pa",
+    "joke_id": "sarcasm_19",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0023": {
+    "key": "cultural_reference_02__P3__pa",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0024": {
+    "key": "sarcasm_17__P1__pa",
+    "joke_id": "sarcasm_17",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0025": {
+    "key": "exaggeration_09__P3__pa",
+    "joke_id": "exaggeration_09",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0026": {
+    "key": "cultural_reference_09__P2__pa",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0027": {
+    "key": "situational_07__P3__pa",
+    "joke_id": "situational_07",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0028": {
+    "key": "sarcasm_16__P2__pa",
+    "joke_id": "sarcasm_16",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0029": {
+    "key": "exaggeration_11__P1__pa",
+    "joke_id": "exaggeration_11",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0030": {
+    "key": "cultural_reference_05__P1__pa",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0031": {
+    "key": "sarcasm_11__P1__pa",
+    "joke_id": "sarcasm_11",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0032": {
+    "key": "exaggeration_12__P2__pa",
+    "joke_id": "exaggeration_12",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0033": {
+    "key": "exaggeration_02__P1__pa",
+    "joke_id": "exaggeration_02",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0034": {
+    "key": "exaggeration_03__P3__pa",
+    "joke_id": "exaggeration_03",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0035": {
+    "key": "cultural_reference_16__P2__pa",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0036": {
+    "key": "situational_04__P2__pa",
+    "joke_id": "situational_04",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0037": {
+    "key": "cultural_reference_05__P3__pa",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0038": {
+    "key": "cultural_reference_13__P3__pa",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0039": {
+    "key": "exaggeration_16__P1__pa",
+    "joke_id": "exaggeration_16",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0040": {
+    "key": "cultural_reference_18__P2__pa",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0041": {
+    "key": "situational_16__P1__pa",
+    "joke_id": "situational_16",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0042": {
+    "key": "situational_05__P3__pa",
+    "joke_id": "situational_05",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0043": {
+    "key": "sarcasm_02__P1__pa",
+    "joke_id": "sarcasm_02",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0044": {
+    "key": "exaggeration_05__P3__pa",
+    "joke_id": "exaggeration_05",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0045": {
+    "key": "sarcasm_02__P2__pa",
+    "joke_id": "sarcasm_02",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0046": {
+    "key": "cultural_reference_18__P1__pa",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0047": {
+    "key": "sarcasm_20__P1__pa",
+    "joke_id": "sarcasm_20",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0048": {
+    "key": "cultural_reference_01__P2__pa",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0049": {
+    "key": "sarcasm_18__P2__pa",
+    "joke_id": "sarcasm_18",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0050": {
+    "key": "sarcasm_03__P2__pa",
+    "joke_id": "sarcasm_03",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0051": {
+    "key": "situational_10__P1__pa",
+    "joke_id": "situational_10",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0052": {
+    "key": "cultural_reference_09__P1__pa",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0053": {
+    "key": "sarcasm_15__P2__pa",
+    "joke_id": "sarcasm_15",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0054": {
+    "key": "sarcasm_14__P3__pa",
+    "joke_id": "sarcasm_14",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0055": {
+    "key": "exaggeration_20__P2__pa",
+    "joke_id": "exaggeration_20",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0056": {
+    "key": "cultural_reference_02__P1__pa",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0057": {
+    "key": "exaggeration_10__P1__pa",
+    "joke_id": "exaggeration_10",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0058": {
+    "key": "situational_14__P2__pa",
+    "joke_id": "situational_14",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0059": {
+    "key": "sarcasm_15__P1__pa",
+    "joke_id": "sarcasm_15",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0060": {
+    "key": "sarcasm_10__P3__pa",
+    "joke_id": "sarcasm_10",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0061": {
+    "key": "exaggeration_01__P2__pa",
+    "joke_id": "exaggeration_01",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0062": {
+    "key": "cultural_reference_09__P3__pa",
+    "joke_id": "cultural_reference_09",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0063": {
+    "key": "cultural_reference_02__P2__pa",
+    "joke_id": "cultural_reference_02",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0064": {
+    "key": "situational_14__P3__pa",
+    "joke_id": "situational_14",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0065": {
+    "key": "exaggeration_14__P2__pa",
+    "joke_id": "exaggeration_14",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0066": {
+    "key": "sarcasm_05__P1__pa",
+    "joke_id": "sarcasm_05",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0067": {
+    "key": "situational_11__P2__pa",
+    "joke_id": "situational_11",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0068": {
+    "key": "cultural_reference_07__P2__pa",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0069": {
+    "key": "situational_01__P1__pa",
+    "joke_id": "situational_01",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0070": {
+    "key": "cultural_reference_04__P2__pa",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0071": {
+    "key": "exaggeration_04__P1__pa",
+    "joke_id": "exaggeration_04",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0072": {
+    "key": "situational_06__P2__pa",
+    "joke_id": "situational_06",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0073": {
+    "key": "cultural_reference_15__P1__pa",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0074": {
+    "key": "cultural_reference_12__P2__pa",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0075": {
+    "key": "sarcasm_08__P3__pa",
+    "joke_id": "sarcasm_08",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0076": {
+    "key": "cultural_reference_13__P1__pa",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0077": {
+    "key": "situational_15__P1__pa",
+    "joke_id": "situational_15",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0078": {
+    "key": "exaggeration_12__P3__pa",
+    "joke_id": "exaggeration_12",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0079": {
+    "key": "situational_03__P2__pa",
+    "joke_id": "situational_03",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0080": {
+    "key": "cultural_reference_11__P1__pa",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0081": {
+    "key": "sarcasm_03__P3__pa",
+    "joke_id": "sarcasm_03",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0082": {
+    "key": "situational_09__P1__pa",
+    "joke_id": "situational_09",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0083": {
+    "key": "cultural_reference_12__P3__pa",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0084": {
+    "key": "exaggeration_08__P1__pa",
+    "joke_id": "exaggeration_08",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0085": {
+    "key": "situational_18__P3__pa",
+    "joke_id": "situational_18",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0086": {
+    "key": "cultural_reference_12__P1__pa",
+    "joke_id": "cultural_reference_12",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0087": {
+    "key": "exaggeration_18__P2__pa",
+    "joke_id": "exaggeration_18",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0088": {
+    "key": "sarcasm_09__P1__pa",
+    "joke_id": "sarcasm_09",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0089": {
+    "key": "cultural_reference_07__P3__pa",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0090": {
+    "key": "sarcasm_08__P2__pa",
+    "joke_id": "sarcasm_08",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0091": {
+    "key": "exaggeration_04__P2__pa",
+    "joke_id": "exaggeration_04",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0092": {
+    "key": "sarcasm_05__P3__pa",
+    "joke_id": "sarcasm_05",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0093": {
+    "key": "exaggeration_02__P2__pa",
+    "joke_id": "exaggeration_02",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0094": {
+    "key": "exaggeration_11__P3__pa",
+    "joke_id": "exaggeration_11",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0095": {
+    "key": "exaggeration_07__P1__pa",
+    "joke_id": "exaggeration_07",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0096": {
+    "key": "cultural_reference_19__P3__pa",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0097": {
+    "key": "sarcasm_01__P3__pa",
+    "joke_id": "sarcasm_01",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0098": {
+    "key": "cultural_reference_14__P2__pa",
+    "joke_id": "cultural_reference_14",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0099": {
+    "key": "situational_02__P3__pa",
+    "joke_id": "situational_02",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0100": {
+    "key": "exaggeration_17__P1__pa",
+    "joke_id": "exaggeration_17",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0101": {
+    "key": "situational_15__P2__pa",
+    "joke_id": "situational_15",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0102": {
+    "key": "sarcasm_09__P3__pa",
+    "joke_id": "sarcasm_09",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0103": {
+    "key": "sarcasm_06__P2__pa",
+    "joke_id": "sarcasm_06",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0104": {
+    "key": "sarcasm_13__P1__pa",
+    "joke_id": "sarcasm_13",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0105": {
+    "key": "situational_05__P1__pa",
+    "joke_id": "situational_05",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0106": {
+    "key": "cultural_reference_20__P2__pa",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0107": {
+    "key": "cultural_reference_06__P1__pa",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0108": {
+    "key": "situational_13__P2__pa",
+    "joke_id": "situational_13",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0109": {
+    "key": "situational_20__P2__pa",
+    "joke_id": "situational_20",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0110": {
+    "key": "sarcasm_07__P2__pa",
+    "joke_id": "sarcasm_07",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0111": {
+    "key": "cultural_reference_20__P3__pa",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0112": {
+    "key": "situational_16__P2__pa",
+    "joke_id": "situational_16",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0113": {
+    "key": "situational_20__P1__pa",
+    "joke_id": "situational_20",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0114": {
+    "key": "situational_02__P1__pa",
+    "joke_id": "situational_02",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0115": {
+    "key": "cultural_reference_08__P2__pa",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0116": {
+    "key": "cultural_reference_10__P2__pa",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0117": {
+    "key": "sarcasm_12__P1__pa",
+    "joke_id": "sarcasm_12",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0118": {
+    "key": "exaggeration_14__P1__pa",
+    "joke_id": "exaggeration_14",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0119": {
+    "key": "cultural_reference_05__P2__pa",
+    "joke_id": "cultural_reference_05",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0120": {
+    "key": "sarcasm_12__P2__pa",
+    "joke_id": "sarcasm_12",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0121": {
+    "key": "situational_10__P3__pa",
+    "joke_id": "situational_10",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0122": {
+    "key": "sarcasm_14__P2__pa",
+    "joke_id": "sarcasm_14",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0123": {
+    "key": "exaggeration_13__P1__pa",
+    "joke_id": "exaggeration_13",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0124": {
+    "key": "exaggeration_19__P1__pa",
+    "joke_id": "exaggeration_19",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0125": {
+    "key": "situational_19__P3__pa",
+    "joke_id": "situational_19",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0126": {
+    "key": "situational_13__P3__pa",
+    "joke_id": "situational_13",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0127": {
+    "key": "sarcasm_20__P3__pa",
+    "joke_id": "sarcasm_20",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0128": {
+    "key": "sarcasm_16__P1__pa",
+    "joke_id": "sarcasm_16",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0129": {
+    "key": "situational_13__P1__pa",
+    "joke_id": "situational_13",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0130": {
+    "key": "situational_19__P1__pa",
+    "joke_id": "situational_19",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0131": {
+    "key": "sarcasm_03__P1__pa",
+    "joke_id": "sarcasm_03",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0132": {
+    "key": "situational_11__P1__pa",
+    "joke_id": "situational_11",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0133": {
+    "key": "sarcasm_19__P1__pa",
+    "joke_id": "sarcasm_19",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0134": {
+    "key": "exaggeration_16__P2__pa",
+    "joke_id": "exaggeration_16",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0135": {
+    "key": "exaggeration_19__P3__pa",
+    "joke_id": "exaggeration_19",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0136": {
+    "key": "cultural_reference_07__P1__pa",
+    "joke_id": "cultural_reference_07",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0137": {
+    "key": "sarcasm_11__P2__pa",
+    "joke_id": "sarcasm_11",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0138": {
+    "key": "exaggeration_01__P3__pa",
+    "joke_id": "exaggeration_01",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0139": {
+    "key": "situational_09__P3__pa",
+    "joke_id": "situational_09",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0140": {
+    "key": "cultural_reference_03__P1__pa",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0141": {
+    "key": "cultural_reference_13__P2__pa",
+    "joke_id": "cultural_reference_13",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0142": {
+    "key": "situational_06__P1__pa",
+    "joke_id": "situational_06",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0143": {
+    "key": "cultural_reference_20__P1__pa",
+    "joke_id": "cultural_reference_20",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0144": {
+    "key": "situational_01__P3__pa",
+    "joke_id": "situational_01",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0145": {
+    "key": "exaggeration_01__P1__pa",
+    "joke_id": "exaggeration_01",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0146": {
+    "key": "cultural_reference_08__P3__pa",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0147": {
+    "key": "exaggeration_09__P2__pa",
+    "joke_id": "exaggeration_09",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0148": {
+    "key": "sarcasm_04__P3__pa",
+    "joke_id": "sarcasm_04",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0149": {
+    "key": "exaggeration_05__P1__pa",
+    "joke_id": "exaggeration_05",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0150": {
+    "key": "cultural_reference_08__P1__pa",
+    "joke_id": "cultural_reference_08",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0151": {
+    "key": "cultural_reference_15__P2__pa",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0152": {
+    "key": "sarcasm_01__P2__pa",
+    "joke_id": "sarcasm_01",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0153": {
+    "key": "situational_11__P3__pa",
+    "joke_id": "situational_11",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0154": {
+    "key": "cultural_reference_19__P1__pa",
+    "joke_id": "cultural_reference_19",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0155": {
+    "key": "sarcasm_13__P3__pa",
+    "joke_id": "sarcasm_13",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0156": {
+    "key": "exaggeration_18__P3__pa",
+    "joke_id": "exaggeration_18",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0157": {
+    "key": "exaggeration_20__P3__pa",
+    "joke_id": "exaggeration_20",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0158": {
+    "key": "exaggeration_08__P2__pa",
+    "joke_id": "exaggeration_08",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0159": {
+    "key": "situational_12__P1__pa",
+    "joke_id": "situational_12",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0160": {
+    "key": "situational_16__P3__pa",
+    "joke_id": "situational_16",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0161": {
+    "key": "situational_05__P2__pa",
+    "joke_id": "situational_05",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0162": {
+    "key": "cultural_reference_18__P3__pa",
+    "joke_id": "cultural_reference_18",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0163": {
+    "key": "exaggeration_05__P2__pa",
+    "joke_id": "exaggeration_05",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0164": {
+    "key": "sarcasm_16__P3__pa",
+    "joke_id": "sarcasm_16",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0165": {
+    "key": "situational_08__P3__pa",
+    "joke_id": "situational_08",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0166": {
+    "key": "sarcasm_07__P3__pa",
+    "joke_id": "sarcasm_07",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0167": {
+    "key": "sarcasm_20__P2__pa",
+    "joke_id": "sarcasm_20",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0168": {
+    "key": "exaggeration_06__P3__pa",
+    "joke_id": "exaggeration_06",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0169": {
+    "key": "sarcasm_09__P2__pa",
+    "joke_id": "sarcasm_09",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0170": {
+    "key": "sarcasm_13__P2__pa",
+    "joke_id": "sarcasm_13",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0171": {
+    "key": "cultural_reference_15__P3__pa",
+    "joke_id": "cultural_reference_15",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0172": {
+    "key": "exaggeration_13__P2__pa",
+    "joke_id": "exaggeration_13",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0173": {
+    "key": "situational_09__P2__pa",
+    "joke_id": "situational_09",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0174": {
+    "key": "exaggeration_16__P3__pa",
+    "joke_id": "exaggeration_16",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0175": {
+    "key": "cultural_reference_17__P2__pa",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0176": {
+    "key": "cultural_reference_11__P3__pa",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0177": {
+    "key": "sarcasm_08__P1__pa",
+    "joke_id": "sarcasm_08",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0178": {
+    "key": "exaggeration_06__P1__pa",
+    "joke_id": "exaggeration_06",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0179": {
+    "key": "exaggeration_15__P2__pa",
+    "joke_id": "exaggeration_15",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0180": {
+    "key": "exaggeration_08__P3__pa",
+    "joke_id": "exaggeration_08",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0181": {
+    "key": "exaggeration_15__P3__pa",
+    "joke_id": "exaggeration_15",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0182": {
+    "key": "situational_04__P3__pa",
+    "joke_id": "situational_04",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0183": {
+    "key": "exaggeration_07__P2__pa",
+    "joke_id": "exaggeration_07",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0184": {
+    "key": "sarcasm_04__P1__pa",
+    "joke_id": "sarcasm_04",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0185": {
+    "key": "exaggeration_06__P2__pa",
+    "joke_id": "exaggeration_06",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0186": {
+    "key": "situational_07__P2__pa",
+    "joke_id": "situational_07",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0187": {
+    "key": "cultural_reference_11__P2__pa",
+    "joke_id": "cultural_reference_11",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0188": {
+    "key": "sarcasm_17__P2__pa",
+    "joke_id": "sarcasm_17",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0189": {
+    "key": "situational_18__P2__pa",
+    "joke_id": "situational_18",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0190": {
+    "key": "sarcasm_14__P1__pa",
+    "joke_id": "sarcasm_14",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0191": {
+    "key": "situational_17__P3__pa",
+    "joke_id": "situational_17",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0192": {
+    "key": "sarcasm_17__P3__pa",
+    "joke_id": "sarcasm_17",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0193": {
+    "key": "cultural_reference_06__P3__pa",
+    "joke_id": "cultural_reference_06",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0194": {
+    "key": "exaggeration_17__P3__pa",
+    "joke_id": "exaggeration_17",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0195": {
+    "key": "exaggeration_12__P1__pa",
+    "joke_id": "exaggeration_12",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0196": {
+    "key": "cultural_reference_17__P3__pa",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0197": {
+    "key": "sarcasm_18__P1__pa",
+    "joke_id": "sarcasm_18",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0198": {
+    "key": "situational_03__P3__pa",
+    "joke_id": "situational_03",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0199": {
+    "key": "situational_04__P1__pa",
+    "joke_id": "situational_04",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0200": {
+    "key": "situational_02__P2__pa",
+    "joke_id": "situational_02",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0201": {
+    "key": "sarcasm_19__P2__pa",
+    "joke_id": "sarcasm_19",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0202": {
+    "key": "situational_18__P1__pa",
+    "joke_id": "situational_18",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0203": {
+    "key": "sarcasm_05__P2__pa",
+    "joke_id": "sarcasm_05",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0204": {
+    "key": "cultural_reference_01__P1__pa",
+    "joke_id": "cultural_reference_01",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0205": {
+    "key": "situational_12__P2__pa",
+    "joke_id": "situational_12",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0206": {
+    "key": "situational_01__P2__pa",
+    "joke_id": "situational_01",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0207": {
+    "key": "cultural_reference_04__P3__pa",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0208": {
+    "key": "exaggeration_02__P3__pa",
+    "joke_id": "exaggeration_02",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0209": {
+    "key": "cultural_reference_17__P1__pa",
+    "joke_id": "cultural_reference_17",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0210": {
+    "key": "sarcasm_10__P1__pa",
+    "joke_id": "sarcasm_10",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0211": {
+    "key": "exaggeration_13__P3__pa",
+    "joke_id": "exaggeration_13",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0212": {
+    "key": "situational_17__P1__pa",
+    "joke_id": "situational_17",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0213": {
+    "key": "situational_19__P2__pa",
+    "joke_id": "situational_19",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0214": {
+    "key": "sarcasm_12__P3__pa",
+    "joke_id": "sarcasm_12",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0215": {
+    "key": "situational_14__P1__pa",
+    "joke_id": "situational_14",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0216": {
+    "key": "exaggeration_07__P3__pa",
+    "joke_id": "exaggeration_07",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0217": {
+    "key": "situational_08__P1__pa",
+    "joke_id": "situational_08",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0218": {
+    "key": "situational_03__P1__pa",
+    "joke_id": "situational_03",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0219": {
+    "key": "exaggeration_10__P2__pa",
+    "joke_id": "exaggeration_10",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0220": {
+    "key": "exaggeration_18__P1__pa",
+    "joke_id": "exaggeration_18",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0221": {
+    "key": "sarcasm_11__P3__pa",
+    "joke_id": "sarcasm_11",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0222": {
+    "key": "cultural_reference_10__P1__pa",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0223": {
+    "key": "cultural_reference_04__P1__pa",
+    "joke_id": "cultural_reference_04",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0224": {
+    "key": "exaggeration_03__P2__pa",
+    "joke_id": "exaggeration_03",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0225": {
+    "key": "sarcasm_10__P2__pa",
+    "joke_id": "sarcasm_10",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0226": {
+    "key": "cultural_reference_16__P1__pa",
+    "joke_id": "cultural_reference_16",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0227": {
+    "key": "exaggeration_03__P1__pa",
+    "joke_id": "exaggeration_03",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0228": {
+    "key": "situational_15__P3__pa",
+    "joke_id": "situational_15",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0229": {
+    "key": "cultural_reference_10__P3__pa",
+    "joke_id": "cultural_reference_10",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0230": {
+    "key": "cultural_reference_03__P2__pa",
+    "joke_id": "cultural_reference_03",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "cultural_reference"
+  },
+  "PA_T0231": {
+    "key": "exaggeration_09__P1__pa",
+    "joke_id": "exaggeration_09",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0232": {
+    "key": "sarcasm_06__P3__pa",
+    "joke_id": "sarcasm_06",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0233": {
+    "key": "situational_12__P3__pa",
+    "joke_id": "situational_12",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  },
+  "PA_T0234": {
+    "key": "sarcasm_18__P3__pa",
+    "joke_id": "sarcasm_18",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0235": {
+    "key": "exaggeration_15__P1__pa",
+    "joke_id": "exaggeration_15",
+    "prompt": "P1",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0236": {
+    "key": "sarcasm_04__P2__pa",
+    "joke_id": "sarcasm_04",
+    "prompt": "P2",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0237": {
+    "key": "sarcasm_15__P3__pa",
+    "joke_id": "sarcasm_15",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "sarcasm"
+  },
+  "PA_T0238": {
+    "key": "exaggeration_10__P3__pa",
+    "joke_id": "exaggeration_10",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0239": {
+    "key": "exaggeration_04__P3__pa",
+    "joke_id": "exaggeration_04",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "exaggeration"
+  },
+  "PA_T0240": {
+    "key": "situational_06__P3__pa",
+    "joke_id": "situational_06",
+    "prompt": "P3",
+    "lang": "pa",
+    "category": "situational"
+  }
+}

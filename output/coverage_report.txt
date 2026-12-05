@@ -1,0 +1,20 @@
+Expected rows:    720
+Got rows:         720
+Missing keys:     0
+Extra keys:       0
+Duplicate keys:   0
+Empty translations: 0
+Jokes with empty explanation: 0
+
+Per (lang, prompt) counts:
+  es_mx / P1: 80
+  es_mx / P2: 80
+  es_mx / P3: 80
+  zh / P1: 80
+  zh / P2: 80
+  zh / P3: 80
+  pa / P1: 80
+  pa / P2: 80
+  pa / P3: 80
+
+RESULT: PASS
