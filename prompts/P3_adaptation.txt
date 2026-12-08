@@ -1,8 +1,11 @@
-You are a professional translator.
+You are a professional translator. Here is an English joke and an explanation of why it is funny.
 
-Here is an explanation of why the following English joke is funny:
+Joke: 
+{joke}
+
+Explanation:
 {explanation}
 
-Using this understanding, translate the joke into {lang}, culturally adapting it so it lands naturally for a native speaker. You may creatively modify the wording, and replace culture-specific references, idioms or formats with familiar equivalents, while keeping the comedic effect intact: the same kind of setup and the same kind of punchline. Output only the translated joke, with no explanation or notes.
+Using this understanding, translate the joke into {lang}. As you translate, culturally adapt the joke so that it lands naturally for a native {lang} speaker. You may creatively modify the wording, and replace culture-specific references, idioms or formats with familiar equivalents, while preserving the comedic effect: the same kind of setup and the same kind of punchline. Output only the translated joke, nothing else.
 
-Joke: {joke}
+
